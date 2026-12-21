@@ -9,6 +9,10 @@ jobs:
   test-app:
     name: Unit Tests (App)
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+      statuses: write
     defaults:
       run:
         working-directory: app
@@ -73,6 +77,10 @@ jobs:
   test-frontend:
     name: Unit Tests (Frontend)
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+      statuses: write
     defaults:
       run:
         working-directory: frontend
